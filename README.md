@@ -9,6 +9,7 @@ A clean, maintainable, production-ready website for **KoDriftDev**, a Pakistan-b
 ## Table of Contents
 
 - [Tech Stack](#tech-stack)
+- [Featured Work](#featured-work)
 - [Getting Started](#getting-started)
 - [Project Structure](#project-structure)
 - [Content Management](#content-management)
@@ -32,6 +33,27 @@ A clean, maintainable, production-ready website for **KoDriftDev**, a Pakistan-b
 | Fonts       | Manrope, DM Sans, JetBrains Mono via `next/font/google` |
 
 Content-first architecture: typed TypeScript data files in `src/content/`, designed for a future MDX or headless CMS migration.
+
+---
+
+## Featured Work
+
+The portfolio currently showcases 12 projects (full case studies live in `src/content/projects.ts` and render under `/work`):
+
+| Project | Category | Stack |
+|---------|----------|-------|
+| Mood Weather — Mood & Weather Companion App | Mobile App | Flutter, Dart, Supabase, Open-Meteo API, Hive |
+| OrderKar — Restaurant Management System | Restaurant Technology | Next.js, TypeScript, Tailwind CSS, Supabase, Cloudinary |
+| AURA-X Custom OMS & E-Commerce Platform | E-Commerce & Operations | Next.js, TypeScript, Tailwind CSS, Supabase |
+| Cluck n Moo — Restaurant Ordering & Operations Platform | Restaurant Technology | Next.js, TypeScript, Tailwind CSS, Cloudinary |
+| KoDrift Pharmacy SaaS | Business Software | Next.js, TypeScript, Tailwind CSS |
+| MediBook Clinic Booking Platform | Healthcare Technology | Next.js, TypeScript, Tailwind CSS |
+| Prime Energy UK — Heat Pump Profitability & Job Management System | Business Software | Next.js, TypeScript, Tailwind CSS, Turso, GOV.UK EPC API |
+| Rawayat Marquee & Marriage Hall — Venue Website | Business Website | Next.js, TypeScript, Tailwind CSS |
+| VOLT — Energy Drink Concept Website | Concept Website | Next.js, TypeScript, Tailwind CSS, Framer Motion |
+| SoundMind AI | Mobile App | Flutter, Dart, Riverpod |
+| Aether Diary | Mobile App | Flutter, Dart, SQLite, BLoC |
+| Developer Portfolio Website | Portfolio Website | Next.js, TypeScript, Tailwind CSS |
 
 ---
 
