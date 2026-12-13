@@ -81,6 +81,19 @@ const THEME_CONFIGS: Record<string, ProjectThemeConfig> = {
     badgeText: "#6B21A8",
     tagPills: ["Flutter Mobile", "Live Sandbox", "Voice Journal"],
   },
+  "mood-weather-app": {
+    slug: "mood-weather-app",
+    filterCategories: ["all", "apps"],
+    hoverKey: "moodweather",
+    themeColor: "#E11D63", // Liquid Sunset Pink
+    themeGradient: "linear-gradient(135deg, rgba(225, 29, 99, 0.12) 0%, rgba(249, 115, 22, 0.04) 50%, rgba(255, 255, 255, 0.9) 100%)",
+    borderColor: "rgba(225, 29, 99, 0.22)",
+    borderHoverColor: "rgba(225, 29, 99, 0.65)",
+    shadowColor: "rgba(225, 29, 99, 0.22)",
+    badgeBg: "rgba(252, 231, 243, 0.95)",
+    badgeText: "#9D174D",
+    tagPills: ["Flutter Mobile", "Live Weather", "Mood Journal"],
+  },
   "cluck-n-moo-restaurant-platform": {
     slug: "cluck-n-moo-restaurant-platform",
     filterCategories: ["all", "web", "apps"],
@@ -93,6 +106,19 @@ const THEME_CONFIGS: Record<string, ProjectThemeConfig> = {
     badgeBg: "rgba(255, 237, 213, 0.95)",
     badgeText: "#9A3412",
     tagPills: ["Mobile-First", "Restaurant Ordering", "Kitchen Ops"],
+  },
+  "orderkar-restaurant-management": {
+    slug: "orderkar-restaurant-management",
+    filterCategories: ["all", "web", "saas", "apps"],
+    hoverKey: "orderkar",
+    themeColor: "#0F766E", // OrderKar Teal
+    themeGradient: "linear-gradient(135deg, rgba(15, 118, 110, 0.12) 0%, rgba(20, 184, 166, 0.04) 50%, rgba(255, 255, 255, 0.9) 100%)",
+    borderColor: "rgba(15, 118, 110, 0.22)",
+    borderHoverColor: "rgba(15, 118, 110, 0.65)",
+    shadowColor: "rgba(15, 118, 110, 0.22)",
+    badgeBg: "rgba(204, 251, 241, 0.95)",
+    badgeText: "#115E59",
+    tagPills: ["Restaurant RMS", "Kitchen Display", "Waiter Flow"],
   },
   "kodrift-pharmacy-saas": {
     slug: "kodrift-pharmacy-saas",
@@ -145,6 +171,32 @@ const THEME_CONFIGS: Record<string, ProjectThemeConfig> = {
     badgeBg: "rgba(243, 232, 255, 0.95)",
     badgeText: "#6B21A8",
     tagPills: ["Portfolio", "Personal Branding", "Next.js"],
+  },
+  "rawayat-marquee-website": {
+    slug: "rawayat-marquee-website",
+    filterCategories: ["all", "web"],
+    hoverKey: "rawayat",
+    themeColor: "#9F1239", // Royal Wedding Burgundy
+    themeGradient: "linear-gradient(135deg, rgba(159, 18, 57, 0.12) 0%, rgba(217, 119, 6, 0.04) 50%, rgba(255, 255, 255, 0.9) 100%)",
+    borderColor: "rgba(159, 18, 57, 0.22)",
+    borderHoverColor: "rgba(159, 18, 57, 0.65)",
+    shadowColor: "rgba(159, 18, 57, 0.22)",
+    badgeBg: "rgba(255, 228, 230, 0.95)",
+    badgeText: "#881337",
+    tagPills: ["Venue Website", "English / Urdu", "WhatsApp Inquiry"],
+  },
+  "volt-energy-drink-website": {
+    slug: "volt-energy-drink-website",
+    filterCategories: ["all", "web"],
+    hoverKey: "volt",
+    themeColor: "#65A30D", // Neon Energy Lime
+    themeGradient: "linear-gradient(135deg, rgba(101, 163, 13, 0.12) 0%, rgba(163, 230, 53, 0.04) 50%, rgba(255, 255, 255, 0.9) 100%)",
+    borderColor: "rgba(101, 163, 13, 0.22)",
+    borderHoverColor: "rgba(101, 163, 13, 0.65)",
+    shadowColor: "rgba(101, 163, 13, 0.22)",
+    badgeBg: "rgba(236, 252, 203, 0.95)",
+    badgeText: "#3F6212",
+    tagPills: ["Concept Website", "Neon Branding", "Framer Motion"],
   },
 };
 
