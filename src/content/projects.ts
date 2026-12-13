@@ -284,4 +284,139 @@ export const projects: Project[] = [
     year: "2026",
     servicesProvided: ["App Development", "Custom Software"],
   },
+  {
+    title: "Mood Weather — Mood & Weather Companion App",
+    slug: "mood-weather-app",
+    category: "Mobile App",
+    featured: true,
+    liveUrl: null,
+    summary:
+      "A Flutter mood and weather app where choosing a mood transforms the whole screen into that mood's living weather atmosphere, with live weather, soundscapes, a mood journal, and analytics.",
+    challenge:
+      "People rarely pause to notice their emotions, and traditional mood trackers feel clinical and boring, so the daily check-in habit does not stick.",
+    solution:
+      "KoDriftDev built a mobile app with six animated mood atmospheres, live city weather, calming soundscapes and Tilawat, motivational quotes, a voice-note journal, and pattern analytics in one experience.",
+    features: [
+      "Six living mood atmospheres with ambient soundscapes",
+      "Live city weather with hourly and daily forecast",
+      "Tilawat and calm music streaming with instant-start pre-download",
+      "Mood journal with intensity, tags, notes, and voice notes",
+      "Analytics report with mood, weather, and trigger patterns",
+      "Home-screen widget, wallpaper sync, and weather-aware reminders",
+      "Email, Google, and guest sign-in with cloud sync",
+      "Fingerprint, face, and PIN app lock",
+    ],
+    role: "Mobile app design and full Flutter development.",
+    techStack: "Flutter, Dart, Supabase, Open-Meteo API, Hive",
+    results: [
+      "Delivered as a complete Android app with account sync and offline-first journal",
+      "Designed around a ten-second daily emotional check-in habit",
+    ],
+    status: "Android App",
+    imagePaths: [
+      "https://res.cloudinary.com/duo55lhwh/image/upload/v1797161309/kodriftdev-portfolio/ka2mxn7ltqi3isfzido4.jpg",
+      "https://res.cloudinary.com/duo55lhwh/image/upload/v1797161312/kodriftdev-portfolio/afpndcxlnuqgxqeajgc1.png",
+      "https://res.cloudinary.com/duo55lhwh/image/upload/v1797161313/kodriftdev-portfolio/gvq4vdyqocf5yovoo3ws.png",
+    ],
+    clientName: "KoDriftDev",
+    year: "2026",
+    servicesProvided: ["App Development"],
+  },
+  {
+    title: "OrderKar — Restaurant Management System",
+    slug: "orderkar-restaurant-management",
+    category: "Restaurant Technology",
+    featured: true,
+    liveUrl: "https://orderkarr.vercel.app/",
+    summary:
+      "A complete restaurant management system covering ordering, kitchen workflow, waiter flow, billing, and owner reporting for independent restaurants.",
+    challenge:
+      "Independent restaurants juggle orders, tables, kitchen tickets, and billing across paper and disconnected tools, which slows service and hides daily performance.",
+    solution:
+      "KoDriftDev built a single system for take-order, kitchen display, pickup and payment collection, table management, printed receipts, and owner dashboards with usage tracking.",
+    features: [
+      "Waiter flow from order to pickup, ready-for-bill, and payment collection",
+      "Kitchen display with live order status",
+      "Table management and QR-based table ordering",
+      "Thermal receipt printing and billing settings",
+      "Owner dashboard with sales and usage reporting",
+      "Subscription plans with a free trial",
+    ],
+    role: "Product design and full-stack development.",
+    techStack: "Next.js, TypeScript, Tailwind CSS, Supabase, Cloudinary",
+    results: [
+      "Launched as a live restaurant platform with tenant subdomains",
+      "Built to run daily restaurant operations from one dashboard",
+    ],
+    imagePaths: [
+      "https://res.cloudinary.com/duo55lhwh/image/upload/v1797161316/kodriftdev-portfolio/tpvgeepdza2jvoq08drb.webp",
+    ],
+    clientName: "OrderKar",
+    year: "2026",
+    servicesProvided: ["Software Development", "Web Development"],
+  },
+  {
+    title: "Rawayat Marquee & Marriage Hall — Venue Website",
+    slug: "rawayat-marquee-website",
+    category: "Business Website",
+    featured: false,
+    liveUrl: null,
+    summary:
+      "An elegant bilingual website for a marquee and marriage hall in Kharian, presenting halls, menus, and booking inquiries in English and Urdu.",
+    challenge:
+      "The venue needed a premium online presence that shows its halls and menus clearly to families planning weddings, in both English and Urdu.",
+    solution:
+      "KoDriftDev designed a royal glass-style website with hall showcases, full menu pages in English and Urdu, photo galleries, and one-tap WhatsApp inquiry.",
+    features: [
+      "Hall and marquee showcase with photo galleries",
+      "Complete menus in English and Urdu (RTL)",
+      "WhatsApp inquiry buttons throughout",
+      "Premium frosted-glass design with smooth reveal animations",
+      "Fully responsive for mobile booking inquiries",
+    ],
+    role: "Website design and development.",
+    techStack: "Next.js, TypeScript, Tailwind CSS",
+    results: [
+      "Delivered as a client website ready for booking inquiries",
+      "Menus presented exactly as supplied by the venue",
+    ],
+    imagePaths: [
+      "https://res.cloudinary.com/duo55lhwh/image/upload/v1797161315/kodriftdev-portfolio/c1tazrgudqtdjaiqpuzq.jpg",
+      "https://res.cloudinary.com/duo55lhwh/image/upload/v1797161316/kodriftdev-portfolio/rbweousq5xtjkjyth9xg.jpg",
+    ],
+    clientName: "Rawayat Marquee & Marriage Hall",
+    year: "2026",
+    servicesProvided: ["Web Development"],
+  },
+  {
+    title: "VOLT — Energy Drink Concept Website",
+    slug: "volt-energy-drink-website",
+    category: "Concept Website",
+    featured: false,
+    liveUrl: "https://volt-energy-lemon.vercel.app/",
+    summary:
+      "A bold black-and-neon concept website for an energy drink brand, built to show high-impact product storytelling on the web.",
+    challenge:
+      "Energy drink brands need instant visual impact: dark, electric design that makes the product feel powerful within seconds.",
+    solution:
+      "KoDriftDev created a concept site with neon-green energy styling, animated sections, and product-focused storytelling.",
+    features: [
+      "Black and neon-green high-impact design",
+      "Animated product storytelling sections",
+      "Smooth motion with Framer Motion",
+      "Fully responsive layout",
+    ],
+    role: "Concept design and front-end development.",
+    techStack: "Next.js, TypeScript, Tailwind CSS, Framer Motion",
+    results: [
+      "Live concept demo for brand website pitches",
+    ],
+    status: "Live Concept Demo",
+    imagePaths: [
+      "https://res.cloudinary.com/duo55lhwh/image/upload/v1797161317/kodriftdev-portfolio/ye1n2z9ojwod1uisxkok.jpg",
+    ],
+    clientName: "VOLT Concept",
+    year: "2026",
+    servicesProvided: ["Web Development"],
+  },
 ];
